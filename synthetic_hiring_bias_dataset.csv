@@ -1,0 +1,1001 @@
+Gender,Age,Education,YearsExperience,SkillsScore,LeadershipRole
+Male,37,Bachelors,19,72,0
+Female,29,Masters,9,100,0
+Male,53,Bachelors,6,75,0
+Male,40,Masters,2,54,0
+Male,33,Bachelors,0,68,1
+Female,48,Masters,2,43,0
+Male,49,High School,11,68,0
+Male,33,High School,12,57,0
+Male,55,Bachelors,2,83,1
+Female,26,High School,14,61,1
+Male,38,Masters,7,68,1
+Male,25,Bachelors,10,60,0
+Male,45,PhD,18,96,0
+Male,22,Bachelors,14,65,0
+Female,30,High School,8,97,0
+Male,50,Masters,5,82,0
+Female,25,Masters,0,77,0
+Female,53,Bachelors,6,75,0
+Female,21,Bachelors,8,75,1
+Male,38,Masters,5,41,1
+Female,52,Bachelors,9,65,0
+Male,31,PhD,10,82,1
+Female,41,PhD,8,69,0
+Female,46,Masters,6,48,0
+Female,45,High School,10,69,1
+Female,42,Masters,12,95,0
+Female,47,High School,4,88,1
+Female,33,High School,17,69,0
+Female,53,Bachelors,9,84,1
+Female,54,Bachelors,10,64,0
+Male,55,Masters,13,44,1
+Male,21,Masters,11,56,0
+Female,41,Masters,14,93,1
+Female,26,Bachelors,11,65,0
+Female,48,Bachelors,6,66,0
+Male,37,Bachelors,11,65,1
+Female,25,PhD,4,98,1
+Male,51,High School,10,94,1
+Male,25,Masters,9,100,1
+Male,58,Bachelors,8,67,1
+Male,23,Bachelors,9,74,0
+Male,43,Masters,0,47,0
+Female,57,Bachelors,7,92,0
+Female,57,Masters,10,52,1
+Female,30,PhD,10,73,0
+Female,30,Bachelors,4,53,0
+Female,39,Bachelors,16,61,0
+Male,37,Bachelors,5,57,1
+Female,41,PhD,14,60,0
+Female,34,Bachelors,12,61,0
+Male,29,Masters,6,61,0
+Female,21,Masters,18,82,0
+Male,33,Masters,4,53,0
+Female,24,High School,14,73,0
+Male,21,Masters,15,88,1
+Female,52,PhD,6,62,1
+Female,54,High School,16,59,0
+Male,48,Bachelors,8,66,1
+Male,51,PhD,11,87,1
+Male,28,High School,11,72,0
+Male,59,Masters,9,62,1
+Male,46,Bachelors,14,77,0
+Male,54,Bachelors,13,53,0
+Male,23,Masters,1,80,1
+Male,32,Bachelors,16,76,0
+Female,21,Bachelors,1,65,0
+Female,25,Bachelors,15,57,0
+Male,50,Bachelors,15,56,1
+Female,50,High School,4,78,0
+Female,37,Bachelors,7,88,0
+Female,43,PhD,4,60,1
+Female,35,Bachelors,8,76,0
+Male,57,Masters,8,38,0
+Female,41,Bachelors,13,61,0
+Male,34,Masters,16,69,0
+Female,22,High School,16,56,0
+Female,31,PhD,7,55,0
+Female,59,Bachelors,8,59,1
+Male,58,Bachelors,1,74,0
+Female,54,High School,5,67,0
+Male,58,High School,14,36,0
+Female,54,Bachelors,18,38,0
+Male,38,Bachelors,3,60,1
+Female,50,Masters,7,76,0
+Male,35,Bachelors,9,28,1
+Male,47,Bachelors,11,62,0
+Female,54,Masters,5,62,1
+Male,58,Masters,12,90,1
+Female,53,High School,7,64,1
+Female,44,High School,9,75,0
+Female,35,High School,12,72,0
+Female,50,Masters,10,38,0
+Female,37,Masters,7,81,0
+Female,25,Bachelors,9,73,1
+Female,49,Masters,9,77,0
+Female,24,Masters,8,100,0
+Female,30,Bachelors,8,38,1
+Female,37,Masters,17,95,0
+Female,30,Bachelors,12,65,1
+Male,37,High School,8,74,1
+Male,40,Bachelors,13,69,1
+Female,44,High School,8,63,1
+Female,25,Bachelors,15,61,0
+Female,54,PhD,11,74,0
+Female,26,High School,9,47,0
+Female,22,High School,12,81,0
+Female,33,Bachelors,2,63,1
+Female,31,PhD,4,53,1
+Female,43,Bachelors,4,63,0
+Male,36,Bachelors,10,88,0
+Female,51,High School,18,61,1
+Male,31,High School,21,75,0
+Female,36,PhD,13,59,0
+Female,28,PhD,12,81,0
+Male,24,High School,0,80,1
+Female,24,PhD,7,97,0
+Male,45,Masters,6,67,1
+Female,23,Masters,6,80,1
+Female,52,Bachelors,9,71,0
+Male,23,Bachelors,7,89,0
+Female,47,Bachelors,0,59,1
+Male,49,Masters,13,81,0
+Female,52,High School,4,67,1
+Male,39,High School,11,69,1
+Male,41,Bachelors,20,71,1
+Female,25,Masters,5,73,1
+Female,38,Bachelors,0,68,1
+Male,48,Masters,8,73,1
+Female,42,PhD,15,93,0
+Female,41,High School,19,84,0
+Female,26,Masters,3,83,0
+Male,21,Bachelors,12,63,1
+Male,25,Masters,7,56,0
+Male,32,High School,9,84,1
+Male,46,Masters,23,83,1
+Male,54,Masters,2,92,1
+Male,34,PhD,11,60,1
+Male,46,Masters,12,66,1
+Male,47,Bachelors,15,45,0
+Male,29,Masters,10,64,0
+Female,46,Masters,11,84,0
+Male,42,Bachelors,8,63,1
+Female,50,High School,11,79,0
+Female,37,PhD,8,67,0
+Female,46,Masters,13,74,1
+Male,56,Masters,8,52,1
+Male,21,Bachelors,11,71,1
+Male,28,Masters,9,25,0
+Male,55,Bachelors,15,67,0
+Female,35,Masters,9,45,1
+Male,42,High School,1,88,0
+Male,34,Masters,16,81,1
+Male,46,PhD,5,77,1
+Male,48,High School,6,92,0
+Male,43,PhD,7,55,1
+Female,34,Bachelors,16,96,0
+Male,44,Masters,0,83,0
+Female,22,Masters,25,66,0
+Male,46,Bachelors,15,87,1
+Female,34,Masters,11,53,0
+Male,27,Masters,9,57,1
+Male,23,Bachelors,11,60,1
+Female,43,Bachelors,12,62,0
+Female,38,Masters,13,54,0
+Female,58,Masters,12,88,1
+Male,55,Masters,10,66,1
+Female,35,Masters,9,75,1
+Male,45,Bachelors,9,61,1
+Male,57,Masters,9,42,1
+Female,48,High School,15,74,0
+Female,30,Bachelors,12,41,0
+Male,59,High School,0,68,1
+Male,37,Bachelors,13,49,0
+Female,59,Bachelors,10,99,1
+Female,42,Bachelors,9,83,0
+Female,46,Masters,8,71,0
+Male,45,Bachelors,15,88,1
+Male,37,Bachelors,14,57,1
+Male,33,Bachelors,6,78,0
+Male,40,Bachelors,12,72,0
+Male,45,Bachelors,5,73,1
+Male,24,High School,3,89,0
+Female,30,Masters,6,80,1
+Male,23,Masters,14,74,0
+Male,38,Masters,14,45,1
+Male,56,Bachelors,12,55,1
+Female,42,Bachelors,13,68,0
+Male,54,Masters,12,71,0
+Male,28,Bachelors,6,53,0
+Female,39,Bachelors,12,100,1
+Male,57,High School,14,92,0
+Male,26,Bachelors,13,79,1
+Male,46,Bachelors,15,71,0
+Male,54,Bachelors,13,66,0
+Male,26,Bachelors,11,55,0
+Female,57,Bachelors,15,71,0
+Female,53,Masters,9,73,0
+Female,42,Masters,5,51,1
+Male,41,Masters,9,75,1
+Male,26,Masters,6,67,0
+Male,26,PhD,6,41,0
+Female,24,High School,9,57,1
+Male,50,High School,6,63,1
+Male,31,High School,8,98,0
+Female,50,Masters,0,78,0
+Male,51,Masters,11,49,0
+Female,44,Bachelors,10,77,1
+Female,29,PhD,5,46,0
+Female,23,High School,13,86,0
+Male,51,PhD,14,62,1
+Male,57,Bachelors,1,68,0
+Male,56,High School,6,89,1
+Male,44,Bachelors,6,50,0
+Male,51,Bachelors,5,49,0
+Male,26,Bachelors,14,61,1
+Male,22,Bachelors,9,85,1
+Female,40,Masters,8,47,1
+Male,48,Bachelors,0,27,1
+Female,31,Bachelors,13,63,1
+Male,24,Masters,3,78,1
+Male,35,Masters,10,88,0
+Male,26,Bachelors,11,63,1
+Female,50,Bachelors,16,63,0
+Female,58,High School,3,87,0
+Female,22,High School,0,41,0
+Female,35,Masters,10,64,0
+Male,31,High School,19,72,0
+Female,28,Bachelors,16,76,0
+Male,46,Masters,11,62,0
+Male,25,High School,7,70,1
+Female,26,Bachelors,14,32,0
+Female,46,Bachelors,5,60,0
+Female,24,PhD,12,76,0
+Female,39,Bachelors,12,55,0
+Female,40,Masters,15,70,0
+Female,53,Bachelors,23,76,0
+Female,40,High School,11,64,0
+Female,32,Masters,7,72,0
+Male,21,PhD,9,55,0
+Female,46,Masters,1,66,1
+Female,34,Masters,6,79,0
+Male,58,Masters,7,72,0
+Female,57,Bachelors,7,61,1
+Male,31,Bachelors,10,73,0
+Male,56,Masters,5,80,0
+Female,33,Bachelors,15,39,0
+Male,23,Masters,10,87,1
+Male,53,PhD,9,64,1
+Male,26,Bachelors,8,76,0
+Male,30,Bachelors,10,87,1
+Female,25,Masters,14,49,0
+Male,43,Bachelors,5,59,0
+Female,30,Masters,6,65,1
+Male,22,Bachelors,8,58,0
+Male,33,Masters,3,96,1
+Male,22,High School,5,57,0
+Male,40,Masters,7,61,0
+Female,21,Bachelors,14,73,0
+Female,57,Bachelors,11,51,0
+Male,29,High School,10,64,0
+Male,37,Masters,14,74,1
+Female,29,Masters,9,65,0
+Male,31,Bachelors,11,68,0
+Male,35,High School,9,62,0
+Male,44,High School,11,47,1
+Female,58,Masters,7,74,0
+Female,55,Masters,0,96,0
+Female,50,Bachelors,9,70,0
+Male,51,Bachelors,17,73,0
+Male,25,Bachelors,14,80,0
+Female,34,Bachelors,14,50,1
+Female,31,Bachelors,16,95,0
+Female,29,PhD,10,73,0
+Female,54,High School,10,94,0
+Male,32,Masters,6,59,1
+Female,55,Bachelors,8,97,0
+Male,55,Bachelors,13,81,0
+Female,21,Masters,16,78,0
+Male,42,Masters,9,73,0
+Female,49,PhD,7,66,0
+Female,28,High School,10,88,0
+Female,31,High School,13,72,0
+Female,57,Masters,2,40,0
+Male,34,Bachelors,0,53,0
+Female,50,Bachelors,7,67,0
+Male,55,High School,3,74,0
+Male,41,High School,7,69,1
+Male,57,Masters,9,88,1
+Male,25,High School,7,40,1
+Female,39,Bachelors,17,72,1
+Male,34,Bachelors,11,42,1
+Male,46,Bachelors,11,81,1
+Male,24,High School,13,68,0
+Female,45,Bachelors,4,76,0
+Female,45,High School,15,57,0
+Female,38,Masters,9,89,0
+Female,28,Bachelors,13,85,1
+Male,59,Bachelors,4,78,0
+Male,34,Masters,2,68,0
+Female,52,Masters,14,78,1
+Male,58,Bachelors,11,59,0
+Male,53,Bachelors,5,82,0
+Male,43,Bachelors,5,94,1
+Female,35,Masters,15,86,0
+Female,53,PhD,4,59,0
+Male,45,Masters,18,75,0
+Female,37,Bachelors,5,50,0
+Female,53,Masters,13,78,1
+Female,22,Bachelors,8,76,0
+Female,34,High School,13,41,0
+Female,59,Bachelors,7,52,0
+Male,26,PhD,9,65,1
+Female,26,High School,10,65,1
+Male,23,Masters,4,51,0
+Male,27,Bachelors,13,75,1
+Female,28,Bachelors,7,73,0
+Male,35,High School,8,67,1
+Male,49,Bachelors,5,58,1
+Male,53,Masters,0,85,1
+Female,50,Bachelors,9,94,0
+Female,59,Masters,22,62,0
+Male,47,Masters,13,60,1
+Female,56,PhD,9,77,0
+Female,49,Bachelors,8,64,1
+Female,58,Bachelors,10,67,0
+Female,53,High School,12,81,1
+Male,57,PhD,4,41,0
+Male,47,PhD,15,89,1
+Female,53,Bachelors,13,71,0
+Female,24,Masters,13,63,0
+Male,42,Bachelors,12,68,1
+Male,22,Masters,10,69,1
+Female,30,High School,13,44,1
+Male,25,Masters,12,92,0
+Female,30,High School,8,70,0
+Female,53,Masters,7,76,1
+Male,58,Masters,10,84,0
+Male,33,Masters,17,54,0
+Female,51,High School,3,77,0
+Female,56,Bachelors,2,65,0
+Male,44,Bachelors,10,82,0
+Female,35,Bachelors,10,38,0
+Male,49,High School,10,68,0
+Female,28,PhD,11,60,1
+Male,25,Bachelors,8,76,0
+Male,49,Bachelors,17,77,0
+Male,24,Bachelors,1,59,0
+Female,32,Bachelors,5,59,1
+Female,22,Masters,9,68,0
+Male,47,Bachelors,1,56,0
+Female,51,PhD,9,82,0
+Male,56,Bachelors,18,64,0
+Male,56,PhD,10,26,1
+Female,46,Masters,11,64,1
+Female,47,Bachelors,3,54,1
+Male,25,PhD,6,45,1
+Female,40,High School,8,51,0
+Female,31,Masters,8,71,1
+Male,30,Bachelors,16,89,0
+Male,58,Masters,12,74,1
+Female,26,Masters,4,60,0
+Male,28,Masters,11,76,1
+Male,43,Masters,12,63,1
+Female,46,Bachelors,15,59,1
+Male,32,High School,17,52,1
+Male,46,Bachelors,4,43,0
+Female,33,High School,5,64,1
+Female,38,Masters,3,72,0
+Male,45,Bachelors,8,68,0
+Male,53,PhD,12,63,0
+Female,32,Masters,14,55,1
+Female,56,Masters,9,79,1
+Female,24,High School,8,50,0
+Female,25,Masters,10,81,1
+Male,57,PhD,5,54,0
+Female,28,Bachelors,20,58,0
+Female,48,Masters,1,47,0
+Male,51,Masters,10,62,0
+Female,29,High School,20,84,0
+Male,49,Bachelors,10,77,1
+Female,34,Bachelors,9,84,0
+Female,42,High School,8,77,1
+Female,31,Bachelors,9,53,1
+Male,43,High School,16,65,0
+Male,21,High School,0,58,1
+Female,57,High School,17,89,0
+Male,41,PhD,2,52,0
+Male,46,Bachelors,8,83,0
+Male,56,PhD,7,83,0
+Male,43,Bachelors,12,97,0
+Male,21,Bachelors,2,63,0
+Male,35,Bachelors,12,80,1
+Female,41,Bachelors,20,100,0
+Female,29,High School,3,60,0
+Male,29,Masters,10,46,0
+Female,30,Bachelors,6,41,1
+Female,46,Masters,12,80,0
+Female,55,Masters,10,41,0
+Female,45,High School,6,64,0
+Male,46,High School,12,76,0
+Female,31,Masters,19,72,0
+Female,58,Bachelors,9,76,0
+Male,22,High School,13,73,0
+Male,27,PhD,3,89,1
+Female,38,High School,5,55,0
+Female,47,Masters,12,59,1
+Female,54,PhD,17,58,0
+Female,47,Bachelors,11,82,0
+Female,37,High School,8,83,0
+Female,44,High School,9,76,0
+Male,45,Bachelors,3,87,1
+Female,27,High School,13,52,0
+Female,26,Masters,14,95,0
+Male,44,High School,7,92,0
+Male,53,Bachelors,7,81,1
+Male,49,PhD,11,96,0
+Male,42,Masters,7,45,0
+Female,46,Masters,9,62,0
+Female,48,Bachelors,20,58,1
+Female,41,Masters,8,80,0
+Female,27,Bachelors,8,54,0
+Female,37,Bachelors,6,81,1
+Female,40,High School,13,90,1
+Male,40,Masters,9,80,1
+Female,42,Bachelors,6,74,1
+Male,48,High School,16,55,1
+Male,27,Bachelors,17,57,0
+Female,21,Bachelors,6,88,0
+Male,52,Masters,0,81,0
+Female,33,Masters,15,69,1
+Male,50,Masters,6,63,1
+Female,43,High School,13,39,0
+Male,39,Bachelors,0,53,1
+Female,52,Bachelors,14,98,0
+Female,50,High School,3,50,0
+Female,49,Bachelors,13,72,0
+Female,49,Masters,10,85,0
+Female,50,High School,5,51,1
+Male,36,Bachelors,7,72,0
+Male,39,Bachelors,13,84,1
+Male,38,High School,10,70,0
+Female,21,Bachelors,12,100,0
+Male,34,PhD,19,44,0
+Female,22,Masters,2,85,0
+Female,48,PhD,18,67,0
+Male,50,Bachelors,10,81,0
+Male,58,High School,5,76,1
+Female,24,Bachelors,3,59,0
+Male,21,Bachelors,9,73,0
+Female,28,Masters,14,42,0
+Female,49,High School,9,79,0
+Female,59,Bachelors,17,74,1
+Female,23,High School,2,79,0
+Female,52,Bachelors,9,85,0
+Male,30,Masters,3,75,0
+Male,30,Bachelors,11,72,0
+Female,39,Bachelors,14,56,1
+Female,54,Bachelors,7,59,0
+Male,53,Bachelors,0,87,1
+Male,43,Masters,10,91,0
+Female,48,Masters,12,66,0
+Male,52,PhD,12,70,0
+Female,27,Masters,16,56,0
+Male,49,Bachelors,4,87,1
+Female,28,Masters,13,79,1
+Male,21,Bachelors,15,99,0
+Female,23,Bachelors,1,56,0
+Male,44,Masters,11,64,1
+Male,43,High School,7,73,0
+Female,28,PhD,9,79,0
+Male,57,Bachelors,11,66,0
+Female,23,Masters,7,56,0
+Male,53,Masters,6,83,1
+Female,48,Masters,10,80,0
+Male,28,Masters,4,56,0
+Female,54,Masters,4,90,0
+Male,55,High School,13,87,0
+Female,52,Bachelors,4,72,0
+Male,44,High School,13,71,1
+Female,34,Masters,12,78,0
+Female,52,Bachelors,1,57,1
+Female,36,Masters,6,70,1
+Male,24,High School,15,37,0
+Female,57,High School,5,83,0
+Male,41,Masters,7,46,0
+Female,34,High School,12,92,0
+Male,51,High School,13,65,1
+Female,38,High School,8,66,1
+Male,27,PhD,7,60,1
+Male,30,Masters,17,65,1
+Female,27,Bachelors,18,91,1
+Male,53,Bachelors,14,32,1
+Male,43,Bachelors,10,89,0
+Female,41,Masters,5,75,0
+Male,39,Masters,5,51,0
+Male,39,High School,12,53,1
+Male,56,High School,12,95,0
+Female,49,High School,17,55,0
+Male,38,Masters,13,52,0
+Female,22,Masters,2,87,0
+Male,21,Bachelors,15,75,0
+Male,25,High School,5,55,1
+Male,40,High School,8,73,0
+Female,31,PhD,11,54,1
+Male,22,Bachelors,19,86,0
+Male,23,Masters,25,85,1
+Female,43,Masters,13,77,0
+Male,32,Bachelors,9,75,0
+Female,40,Bachelors,12,96,0
+Female,25,High School,14,69,0
+Male,57,Masters,8,52,0
+Female,58,Masters,18,76,0
+Male,50,Masters,11,100,1
+Female,29,Bachelors,12,54,1
+Female,54,High School,13,64,0
+Male,55,PhD,12,76,0
+Female,42,Masters,14,69,1
+Female,44,Bachelors,6,55,0
+Female,37,PhD,7,86,1
+Female,30,Masters,4,100,1
+Female,50,Bachelors,12,72,0
+Male,43,Masters,13,56,0
+Female,52,Masters,12,46,1
+Male,37,Masters,18,73,1
+Female,37,High School,9,86,0
+Male,34,Bachelors,13,77,0
+Male,29,PhD,4,69,1
+Female,22,Bachelors,8,61,1
+Female,45,Bachelors,13,53,1
+Female,59,Bachelors,14,82,1
+Male,29,Bachelors,8,83,0
+Female,42,Masters,9,46,0
+Male,24,PhD,2,93,0
+Male,46,Bachelors,8,78,0
+Male,49,High School,14,90,0
+Female,54,High School,12,49,1
+Female,43,Masters,12,49,1
+Male,57,Masters,10,67,0
+Male,31,Bachelors,10,77,1
+Female,26,Masters,6,96,0
+Male,38,Masters,13,80,1
+Female,41,Masters,12,66,1
+Male,56,PhD,12,54,1
+Female,58,Bachelors,7,88,1
+Male,54,Masters,0,55,1
+Female,37,Bachelors,15,94,0
+Male,57,Masters,7,65,1
+Female,45,Masters,5,93,0
+Female,58,Masters,13,80,0
+Male,32,Masters,8,67,0
+Male,43,High School,15,62,0
+Female,42,Bachelors,13,64,1
+Male,41,PhD,13,76,1
+Female,47,PhD,3,71,1
+Male,51,High School,16,61,1
+Female,26,High School,11,67,0
+Female,47,High School,8,71,1
+Female,54,Masters,10,38,0
+Female,32,Masters,1,76,0
+Female,27,Bachelors,12,55,0
+Female,30,Bachelors,4,52,0
+Male,37,Masters,3,44,0
+Male,46,Masters,2,43,1
+Male,41,Bachelors,15,49,0
+Female,48,Bachelors,6,59,0
+Female,22,Bachelors,17,99,1
+Female,21,Bachelors,7,62,0
+Female,56,Bachelors,1,72,1
+Male,46,Masters,4,76,0
+Male,49,Masters,16,71,1
+Female,41,Masters,9,68,1
+Male,31,Masters,7,52,1
+Male,31,High School,10,91,1
+Female,56,Bachelors,12,97,0
+Male,59,High School,15,44,0
+Female,55,Bachelors,17,54,0
+Male,54,Masters,8,65,0
+Female,44,PhD,3,55,1
+Female,42,High School,7,77,0
+Female,25,Bachelors,11,59,1
+Female,53,Masters,5,100,1
+Male,56,Bachelors,5,87,0
+Female,40,Bachelors,11,73,0
+Female,39,Masters,9,85,1
+Female,55,Masters,10,86,1
+Male,37,High School,6,61,0
+Female,54,Bachelors,8,57,0
+Male,29,Masters,5,71,0
+Female,46,Bachelors,14,82,1
+Male,22,High School,15,72,0
+Male,29,Masters,0,46,1
+Female,29,High School,5,57,0
+Male,37,Masters,2,68,0
+Female,21,Bachelors,6,68,0
+Female,45,PhD,9,99,0
+Female,45,Bachelors,2,49,0
+Male,59,Bachelors,5,77,0
+Male,55,High School,4,92,0
+Female,23,Bachelors,11,100,0
+Female,57,Masters,10,63,0
+Male,50,PhD,6,77,0
+Female,58,Bachelors,10,78,0
+Female,54,Bachelors,7,72,0
+Female,32,Masters,8,68,0
+Male,39,Masters,18,76,1
+Male,57,Bachelors,16,32,0
+Male,37,Bachelors,3,80,1
+Female,30,Bachelors,14,71,1
+Female,32,Masters,14,66,0
+Female,36,High School,4,100,0
+Male,44,Masters,14,59,1
+Female,39,Bachelors,17,63,0
+Female,28,Masters,4,99,0
+Female,51,High School,5,57,1
+Female,41,Bachelors,15,61,0
+Male,37,Bachelors,11,67,1
+Male,43,Masters,12,82,0
+Female,57,High School,11,73,1
+Male,36,Bachelors,11,50,0
+Male,26,Bachelors,3,62,0
+Female,28,Bachelors,15,60,0
+Female,45,Masters,15,68,1
+Male,38,Masters,8,76,0
+Female,45,Masters,9,76,0
+Male,32,Bachelors,2,43,0
+Female,35,Masters,12,85,1
+Male,46,Bachelors,12,73,0
+Female,46,High School,9,90,0
+Male,52,High School,15,76,0
+Male,30,Bachelors,8,86,0
+Male,36,Masters,12,76,0
+Female,27,Masters,4,90,0
+Male,37,Masters,9,77,1
+Male,43,Bachelors,9,68,0
+Female,46,Bachelors,11,100,0
+Female,41,High School,8,83,0
+Male,42,Bachelors,9,78,1
+Male,27,Bachelors,14,50,1
+Female,34,High School,7,50,1
+Female,35,Bachelors,1,74,0
+Female,27,Bachelors,18,72,0
+Female,29,Masters,16,60,0
+Female,28,PhD,3,72,0
+Male,43,PhD,13,93,1
+Female,49,Masters,7,80,1
+Male,38,Bachelors,11,52,1
+Male,51,Masters,11,68,1
+Male,50,Masters,8,57,0
+Female,59,High School,6,64,1
+Male,55,Bachelors,6,63,0
+Male,38,Masters,5,62,0
+Female,59,Bachelors,5,51,1
+Male,37,Bachelors,9,68,0
+Male,34,Bachelors,6,61,0
+Female,51,High School,13,26,0
+Male,44,Bachelors,17,100,1
+Male,55,Bachelors,7,86,1
+Male,54,High School,11,64,0
+Female,23,High School,12,70,1
+Female,57,Masters,12,52,0
+Female,46,Bachelors,10,95,0
+Male,43,Bachelors,13,98,1
+Male,59,Bachelors,12,72,1
+Female,35,PhD,3,85,1
+Male,24,Bachelors,14,72,0
+Male,49,Bachelors,14,49,1
+Female,42,Masters,6,63,0
+Female,45,Masters,10,71,1
+Male,33,High School,13,63,0
+Male,38,Masters,8,66,1
+Male,53,Bachelors,15,68,1
+Female,36,Bachelors,21,68,0
+Female,22,High School,6,70,0
+Female,55,High School,3,54,0
+Female,54,Masters,11,59,0
+Male,50,Bachelors,13,50,1
+Female,33,Bachelors,8,84,0
+Female,33,Masters,17,38,1
+Female,38,Masters,3,87,0
+Female,52,High School,13,90,0
+Female,52,Masters,6,65,0
+Male,55,High School,18,30,0
+Male,59,Masters,19,64,0
+Female,49,Masters,6,69,0
+Male,49,PhD,7,54,1
+Female,36,High School,14,62,0
+Female,30,High School,8,92,0
+Male,50,Bachelors,9,79,0
+Male,45,Bachelors,10,56,0
+Female,59,Bachelors,0,46,1
+Female,40,PhD,9,65,1
+Female,25,Bachelors,6,66,1
+Male,21,Bachelors,7,77,0
+Female,50,Masters,17,61,1
+Female,23,Bachelors,3,77,1
+Female,34,Masters,14,99,1
+Male,50,High School,8,82,0
+Female,24,Bachelors,8,69,0
+Female,38,High School,13,67,1
+Male,57,High School,11,64,1
+Female,45,PhD,12,87,1
+Female,21,High School,14,60,0
+Male,35,Bachelors,8,70,0
+Female,29,Bachelors,6,70,0
+Male,35,Bachelors,4,62,1
+Male,44,Masters,5,49,0
+Female,24,High School,24,74,0
+Female,32,Masters,16,69,0
+Female,57,PhD,3,77,0
+Female,57,Bachelors,3,61,0
+Male,26,PhD,12,88,0
+Female,59,High School,12,56,1
+Male,44,Bachelors,12,95,0
+Female,31,Bachelors,8,43,0
+Female,33,Masters,9,76,0
+Female,54,PhD,11,77,1
+Male,45,Bachelors,10,58,0
+Female,27,Masters,0,76,0
+Female,24,High School,8,89,0
+Female,28,Bachelors,5,36,0
+Female,40,Bachelors,10,77,1
+Male,49,PhD,24,32,0
+Female,30,Masters,11,55,1
+Male,54,Bachelors,8,94,0
+Male,46,High School,14,61,0
+Male,23,High School,12,52,0
+Male,26,Bachelors,12,67,0
+Male,25,Bachelors,13,100,0
+Male,25,Masters,20,42,0
+Female,43,Bachelors,4,54,0
+Male,29,Bachelors,12,92,1
+Male,55,High School,5,97,1
+Male,40,Masters,12,68,1
+Female,55,Masters,5,51,1
+Female,38,High School,7,100,0
+Male,37,Masters,8,93,1
+Female,44,Bachelors,14,80,0
+Male,23,High School,14,57,1
+Male,52,Bachelors,3,69,0
+Female,55,Bachelors,10,67,1
+Male,58,High School,6,74,0
+Female,33,PhD,3,91,0
+Female,45,Masters,8,83,1
+Male,29,Masters,8,53,0
+Male,24,Bachelors,22,90,1
+Female,34,Bachelors,12,74,1
+Male,57,Masters,3,80,1
+Male,54,Bachelors,7,91,1
+Male,31,High School,15,53,1
+Female,23,Bachelors,20,69,0
+Female,48,Masters,2,62,1
+Male,49,Bachelors,0,46,1
+Female,29,High School,19,75,0
+Female,23,Masters,11,100,0
+Female,45,Bachelors,5,42,0
+Female,54,Bachelors,12,69,1
+Female,32,High School,0,79,1
+Male,29,Bachelors,10,71,0
+Male,35,Masters,11,68,0
+Male,45,Bachelors,14,50,0
+Female,25,Bachelors,4,73,1
+Female,31,Masters,10,58,1
+Male,54,Masters,5,37,0
+Female,44,Masters,11,87,0
+Male,35,Bachelors,5,84,0
+Male,58,Bachelors,7,70,0
+Male,28,PhD,5,73,0
+Female,25,Masters,13,86,1
+Female,46,High School,14,73,0
+Male,38,High School,8,83,0
+Male,26,Bachelors,10,65,0
+Male,57,PhD,2,89,0
+Male,33,Bachelors,8,74,0
+Female,48,Bachelors,9,72,0
+Female,25,High School,23,50,0
+Male,33,Masters,4,74,1
+Male,37,Masters,17,57,1
+Female,52,Bachelors,14,60,1
+Female,49,Masters,11,57,0
+Male,23,PhD,18,54,1
+Male,54,Bachelors,11,100,0
+Male,47,Bachelors,11,89,1
+Female,33,Bachelors,9,98,0
+Female,53,Masters,16,51,0
+Female,26,Bachelors,15,71,1
+Male,44,Masters,6,50,1
+Male,39,Masters,3,59,0
+Female,36,Bachelors,8,56,0
+Female,48,PhD,5,88,0
+Male,53,Bachelors,9,64,1
+Female,33,High School,16,86,1
+Female,45,Masters,7,79,0
+Male,56,Masters,9,100,0
+Female,47,Bachelors,10,47,1
+Male,58,Masters,14,88,1
+Male,27,PhD,0,87,1
+Male,25,Bachelors,6,55,0
+Male,51,PhD,11,85,1
+Male,43,High School,16,75,0
+Male,30,Bachelors,7,66,1
+Male,52,High School,0,57,1
+Female,50,Masters,13,59,1
+Male,59,Masters,6,100,0
+Male,51,High School,4,70,1
+Female,38,Bachelors,6,81,0
+Female,56,Masters,9,58,0
+Female,22,High School,6,58,0
+Male,34,Masters,0,86,0
+Female,33,Masters,14,49,1
+Male,49,Bachelors,16,63,1
+Male,32,PhD,13,70,1
+Male,59,Bachelors,4,71,0
+Male,22,PhD,8,67,1
+Female,52,Masters,9,75,0
+Female,33,Masters,12,80,0
+Male,47,High School,13,81,1
+Male,37,Masters,6,55,0
+Male,51,Bachelors,10,65,0
+Female,54,High School,12,87,0
+Male,44,High School,17,83,1
+Male,55,Bachelors,13,49,0
+Female,26,Bachelors,13,75,0
+Female,39,Masters,10,40,0
+Male,50,Masters,17,70,0
+Female,27,High School,12,98,0
+Female,30,Masters,5,55,1
+Male,52,High School,17,57,1
+Female,54,Masters,13,81,0
+Male,48,Masters,7,46,1
+Female,35,Bachelors,7,60,0
+Male,50,Masters,11,78,0
+Male,57,Bachelors,12,60,0
+Male,49,Bachelors,10,66,0
+Female,42,Masters,11,81,0
+Male,24,Bachelors,18,76,1
+Female,40,Bachelors,15,74,1
+Male,52,Bachelors,10,64,1
+Male,56,Masters,14,75,1
+Female,24,Bachelors,4,68,0
+Male,47,High School,11,76,0
+Male,37,Masters,19,62,1
+Female,32,Masters,8,67,0
+Male,42,High School,5,55,1
+Male,37,Bachelors,6,69,1
+Male,30,High School,4,57,1
+Male,21,Bachelors,6,53,1
+Female,42,Bachelors,8,73,0
+Female,46,Masters,2,73,1
+Male,38,Masters,10,81,1
+Female,34,Masters,14,63,0
+Male,49,Bachelors,5,76,1
+Female,32,Masters,17,78,0
+Male,56,Bachelors,12,76,1
+Male,55,PhD,15,57,1
+Male,32,Masters,6,72,1
+Male,27,High School,14,75,0
+Male,49,Masters,4,70,1
+Male,31,Bachelors,14,38,0
+Female,53,Masters,10,72,0
+Male,26,High School,12,100,0
+Female,35,High School,4,64,1
+Male,52,Masters,5,59,0
+Female,31,Bachelors,12,75,0
+Female,43,Masters,5,74,1
+Female,46,Bachelors,12,87,0
+Male,54,Masters,3,51,1
+Male,54,Masters,14,80,0
+Female,49,Bachelors,3,78,0
+Male,24,Bachelors,12,67,0
+Female,37,Bachelors,13,75,0
+Male,55,High School,6,85,1
+Female,33,Bachelors,12,83,0
+Female,59,Masters,11,52,1
+Male,35,PhD,7,82,1
+Female,49,Masters,4,69,0
+Male,49,Masters,0,71,0
+Female,31,Masters,11,71,1
+Female,52,Masters,2,67,0
+Male,22,Bachelors,10,87,0
+Male,34,PhD,8,68,1
+Male,40,Masters,13,53,1
+Female,42,Bachelors,8,64,0
+Male,31,High School,8,72,1
+Female,47,Bachelors,13,88,0
+Female,23,Bachelors,11,79,1
+Male,37,Masters,11,57,0
+Male,48,Bachelors,12,100,1
+Female,49,Bachelors,2,73,1
+Female,41,PhD,13,89,0
+Male,36,High School,13,67,1
+Male,57,Bachelors,4,78,0
+Male,40,High School,8,82,1
+Male,26,Masters,9,88,1
+Male,39,PhD,9,85,1
+Female,25,Bachelors,11,83,0
+Female,23,Masters,17,65,0
+Female,21,Bachelors,15,61,0
+Female,58,PhD,3,74,0
+Male,35,Masters,13,83,0
+Male,54,Masters,16,66,0
+Male,55,High School,11,85,1
+Female,45,PhD,15,91,0
+Female,44,Masters,20,56,0
+Male,32,Bachelors,15,57,1
+Male,38,Masters,11,67,0
+Female,35,Bachelors,15,74,0
+Female,36,Masters,10,62,0
+Male,47,High School,10,90,1
+Male,28,Masters,8,76,1
+Female,45,Bachelors,17,70,0
+Male,37,High School,5,48,1
+Male,49,Bachelors,17,50,0
+Male,28,High School,12,74,1
+Female,35,Bachelors,3,38,0
+Female,47,Bachelors,11,85,0
+Female,27,Bachelors,0,67,0
+Female,23,Bachelors,13,100,0
+Female,49,Bachelors,14,100,0
+Female,44,Masters,7,67,1
+Female,23,High School,10,68,0
+Male,40,PhD,19,84,0
+Male,35,Masters,7,95,1
+Male,45,Masters,4,45,0
+Male,50,Bachelors,17,43,1
+Male,34,Masters,19,60,1
+Male,27,High School,10,78,1
+Male,37,High School,15,77,1
+Female,40,Bachelors,16,86,1
+Female,56,Masters,6,52,0
+Male,29,High School,7,35,1
+Male,58,Bachelors,16,82,0
+Female,42,PhD,18,57,1
+Male,22,Masters,12,39,1
+Male,44,Bachelors,5,72,0
+Female,28,High School,19,81,0
+Male,31,Masters,7,68,0
+Female,33,Bachelors,8,63,0
+Male,37,High School,11,67,0
+Female,28,High School,17,64,1
+Female,41,PhD,14,49,1
+Female,38,Masters,12,59,1
+Male,50,Masters,12,77,0
+Female,38,Masters,10,74,1
+Male,51,Bachelors,12,72,1
+Male,58,Bachelors,0,55,0
+Male,52,Bachelors,8,67,0
+Male,31,Bachelors,11,37,0
+Female,45,Bachelors,4,72,1
+Female,53,Masters,11,91,1
+Male,58,Masters,8,47,1
+Male,28,Masters,18,61,0
+Female,31,Bachelors,17,74,1
+Male,42,Masters,7,88,0
+Female,44,Masters,9,63,0
+Male,37,Bachelors,9,59,1
+Male,32,Masters,7,40,0
+Female,52,Bachelors,10,71,1
+Male,35,Bachelors,6,100,0
+Female,36,High School,4,74,0
+Male,42,Bachelors,13,69,0
+Male,48,Bachelors,13,74,1
+Male,40,Masters,5,69,0
+Female,53,PhD,14,57,0
+Male,30,Masters,6,82,1
+Male,52,Masters,11,73,0
+Male,53,Bachelors,14,70,1
+Male,22,Masters,9,55,1
+Female,53,High School,12,89,0
+Female,53,Bachelors,7,79,0
+Male,33,Bachelors,9,61,1
+Female,50,Bachelors,8,85,1
+Male,53,High School,6,62,1
+Male,33,High School,9,58,0
+Male,46,Bachelors,2,58,1
+Female,42,PhD,7,43,0
+Female,59,Bachelors,8,77,1
+Female,22,Bachelors,8,42,1
+Female,58,High School,8,51,0
+Female,59,Masters,9,38,0
+Female,46,Bachelors,12,68,0
+Female,35,Bachelors,14,67,0
+Female,54,Bachelors,6,65,1
+Female,31,High School,3,54,0
+Male,23,High School,4,52,0
+Female,26,Bachelors,7,76,0
+Female,29,High School,8,61,1
+Female,26,High School,6,74,0
+Female,29,Bachelors,3,56,0
+Female,59,Masters,7,72,0
+Female,51,Bachelors,10,89,1
+Female,52,Bachelors,12,78,1
+Female,32,Bachelors,7,63,0
+Female,28,PhD,7,73,0
+Female,28,Bachelors,5,66,0
+Female,48,High School,9,70,0
+Male,40,Masters,5,65,1
+Male,27,High School,12,67,1
+Female,31,Bachelors,1,73,0
+Female,40,Bachelors,8,55,1
+Male,36,Masters,11,54,0
